@@ -76,11 +76,11 @@ Currently, things that I am most interested in right now: ***Go, Kubernetes, Sig
     <summary><b>Recent Activity</b></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#119](https://github.com/crazyuploader/caddy/pull/119) in [crazyuploader/caddy](https://github.com/crazyuploader/caddy)
-2. 💪 Opened PR [#119](https://github.com/crazyuploader/caddy/pull/119) in [crazyuploader/caddy](https://github.com/crazyuploader/caddy)
-3. 🎉 Merged PR [#118](https://github.com/crazyuploader/caddy/pull/118) in [crazyuploader/caddy](https://github.com/crazyuploader/caddy)
-4. 💪 Opened PR [#118](https://github.com/crazyuploader/caddy/pull/118) in [crazyuploader/caddy](https://github.com/crazyuploader/caddy)
-5. ❌ Closed PR [#112](https://github.com/crazyuploader/caddy/pull/112) in [crazyuploader/caddy](https://github.com/crazyuploader/caddy)
+1. ℹ️ Labeled PR [#542](https://github.com/SigNoz/components/pull/542) in [SigNoz/components](https://github.com/SigNoz/components)
+2. ℹ️ Assigned PR [#542](https://github.com/SigNoz/components/pull/542) in [SigNoz/components](https://github.com/SigNoz/components)
+3. 💪 Opened PR [#542](https://github.com/SigNoz/components/pull/542) in [SigNoz/components](https://github.com/SigNoz/components)
+4. 🎉 Merged PR [#119](https://github.com/crazyuploader/caddy/pull/119) in [crazyuploader/caddy](https://github.com/crazyuploader/caddy)
+5. 💪 Opened PR [#119](https://github.com/crazyuploader/caddy/pull/119) in [crazyuploader/caddy](https://github.com/crazyuploader/caddy)
 <!--END_SECTION:activity-->
 </details>
 
