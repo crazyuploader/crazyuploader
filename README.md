@@ -76,11 +76,11 @@ Currently, things that I am most interested in right now: ***Go, Kubernetes, Sig
     <summary><b>Recent Activity</b></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#56](https://github.com/SigNoz/primus.workflows/pull/56) in [SigNoz/primus.workflows](https://github.com/SigNoz/primus.workflows)
-2. ℹ️ Labeled PR [#542](https://github.com/SigNoz/components/pull/542) in [SigNoz/components](https://github.com/SigNoz/components)
-3. ℹ️ Assigned PR [#542](https://github.com/SigNoz/components/pull/542) in [SigNoz/components](https://github.com/SigNoz/components)
-4. 💪 Opened PR [#542](https://github.com/SigNoz/components/pull/542) in [SigNoz/components](https://github.com/SigNoz/components)
-5. 🎉 Merged PR [#119](https://github.com/crazyuploader/caddy/pull/119) in [crazyuploader/caddy](https://github.com/crazyuploader/caddy)
+1. ❗ Opened issue [#458](https://github.com/Forceu/Gokapi/issues/458) in [Forceu/Gokapi](https://github.com/Forceu/Gokapi)
+2. 🗣 Commented on [#397](https://github.com/SigNoz/dashboards/pull/397#issuecomment-7625976808) in [SigNoz/dashboards](https://github.com/SigNoz/dashboards)
+3. 🎉 Merged PR [#56](https://github.com/SigNoz/primus.workflows/pull/56) in [SigNoz/primus.workflows](https://github.com/SigNoz/primus.workflows)
+4. ℹ️ Labeled PR [#542](https://github.com/SigNoz/components/pull/542) in [SigNoz/components](https://github.com/SigNoz/components)
+5. ℹ️ Assigned PR [#542](https://github.com/SigNoz/components/pull/542) in [SigNoz/components](https://github.com/SigNoz/components)
 <!--END_SECTION:activity-->
 </details>
 
