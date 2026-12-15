@@ -76,11 +76,11 @@ Currently, things that I am most interested in right now: ***Go, Kubernetes, Sig
     <summary><b>Recent Activity</b></summary>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#458](https://github.com/Forceu/Gokapi/issues/458) in [Forceu/Gokapi](https://github.com/Forceu/Gokapi)
-2. 🗣 Commented on [#397](https://github.com/SigNoz/dashboards/pull/397#issuecomment-7625976808) in [SigNoz/dashboards](https://github.com/SigNoz/dashboards)
-3. 🎉 Merged PR [#56](https://github.com/SigNoz/primus.workflows/pull/56) in [SigNoz/primus.workflows](https://github.com/SigNoz/primus.workflows)
-4. ℹ️ Labeled PR [#542](https://github.com/SigNoz/components/pull/542) in [SigNoz/components](https://github.com/SigNoz/components)
-5. ℹ️ Assigned PR [#542](https://github.com/SigNoz/components/pull/542) in [SigNoz/components](https://github.com/SigNoz/components)
+1. 🗣 Commented on [#83](https://github.com/crazyuploader/rclone_exporter/pull/83#issuecomment-7723083571) in [crazyuploader/rclone_exporter](https://github.com/crazyuploader/rclone_exporter)
+2. 🗣 Commented on [#397](https://github.com/SigNoz/dashboards/pull/397#issuecomment-7705894369) in [SigNoz/dashboards](https://github.com/SigNoz/dashboards)
+3. ℹ️ Assigned PR [#247](https://github.com/SigNoz/foundry/pull/247) in [SigNoz/foundry](https://github.com/SigNoz/foundry)
+4. ℹ️ Labeled PR [#247](https://github.com/SigNoz/foundry/pull/247) in [SigNoz/foundry](https://github.com/SigNoz/foundry)
+5. 💪 Opened PR [#247](https://github.com/SigNoz/foundry/pull/247) in [SigNoz/foundry](https://github.com/SigNoz/foundry)
 <!--END_SECTION:activity-->
 </details>
 
