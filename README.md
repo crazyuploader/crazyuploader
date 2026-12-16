@@ -76,11 +76,11 @@ Currently, things that I am most interested in right now: ***Go, Kubernetes, Sig
     <summary><b>Recent Activity</b></summary>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#83](https://github.com/crazyuploader/rclone_exporter/pull/83#issuecomment-7723083571) in [crazyuploader/rclone_exporter](https://github.com/crazyuploader/rclone_exporter)
-2. 🗣 Commented on [#397](https://github.com/SigNoz/dashboards/pull/397#issuecomment-7705894369) in [SigNoz/dashboards](https://github.com/SigNoz/dashboards)
-3. ℹ️ Assigned PR [#247](https://github.com/SigNoz/foundry/pull/247) in [SigNoz/foundry](https://github.com/SigNoz/foundry)
-4. ℹ️ Labeled PR [#247](https://github.com/SigNoz/foundry/pull/247) in [SigNoz/foundry](https://github.com/SigNoz/foundry)
-5. 💪 Opened PR [#247](https://github.com/SigNoz/foundry/pull/247) in [SigNoz/foundry](https://github.com/SigNoz/foundry)
+1. ℹ️ Assigned PR [#13949](https://github.com/SigNoz/signoz/pull/13949) in [SigNoz/signoz](https://github.com/SigNoz/signoz)
+2. ℹ️ Labeled PR [#13949](https://github.com/SigNoz/signoz/pull/13949) in [SigNoz/signoz](https://github.com/SigNoz/signoz)
+3. 💪 Opened PR [#13949](https://github.com/SigNoz/signoz/pull/13949) in [SigNoz/signoz](https://github.com/SigNoz/signoz)
+4. 🗣 Commented on [#83](https://github.com/crazyuploader/rclone_exporter/pull/83#issuecomment-7723083571) in [crazyuploader/rclone_exporter](https://github.com/crazyuploader/rclone_exporter)
+5. 🗣 Commented on [#397](https://github.com/SigNoz/dashboards/pull/397#issuecomment-7705894369) in [SigNoz/dashboards](https://github.com/SigNoz/dashboards)
 <!--END_SECTION:activity-->
 </details>
 
