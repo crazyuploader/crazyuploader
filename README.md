@@ -76,11 +76,11 @@ Currently, things that I am most interested in right now: ***Go, Kubernetes, Sig
     <summary><b>Recent Activity</b></summary>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#13949](https://github.com/SigNoz/signoz/pull/13949) in [SigNoz/signoz](https://github.com/SigNoz/signoz)
-2. ℹ️ Labeled PR [#13949](https://github.com/SigNoz/signoz/pull/13949) in [SigNoz/signoz](https://github.com/SigNoz/signoz)
-3. 💪 Opened PR [#13949](https://github.com/SigNoz/signoz/pull/13949) in [SigNoz/signoz](https://github.com/SigNoz/signoz)
-4. 🗣 Commented on [#83](https://github.com/crazyuploader/rclone_exporter/pull/83#issuecomment-7723083571) in [crazyuploader/rclone_exporter](https://github.com/crazyuploader/rclone_exporter)
-5. 🗣 Commented on [#397](https://github.com/SigNoz/dashboards/pull/397#issuecomment-7705894369) in [SigNoz/dashboards](https://github.com/SigNoz/dashboards)
+1. 🎉 Merged PR [#13949](https://github.com/SigNoz/signoz/pull/13949) in [SigNoz/signoz](https://github.com/SigNoz/signoz)
+2. 🎉 Merged PR [#38](https://github.com/crazyuploader/Ubuntu-Mirrors-Scraper/pull/38) in [crazyuploader/Ubuntu-Mirrors-Scraper](https://github.com/crazyuploader/Ubuntu-Mirrors-Scraper)
+3. 🎉 Merged PR [#12](https://github.com/crazyuploader/homebrew-tools/pull/12) in [crazyuploader/homebrew-tools](https://github.com/crazyuploader/homebrew-tools)
+4. 💪 Opened PR [#12](https://github.com/crazyuploader/homebrew-tools/pull/12) in [crazyuploader/homebrew-tools](https://github.com/crazyuploader/homebrew-tools)
+5. 💪 Opened PR [#38](https://github.com/crazyuploader/Ubuntu-Mirrors-Scraper/pull/38) in [crazyuploader/Ubuntu-Mirrors-Scraper](https://github.com/crazyuploader/Ubuntu-Mirrors-Scraper)
 <!--END_SECTION:activity-->
 </details>
 
