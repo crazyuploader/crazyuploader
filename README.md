@@ -76,11 +76,11 @@ Currently, things that I am most interested in right now: ***Go, Kubernetes, Sig
     <summary><b>Recent Activity</b></summary>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#68](https://github.com/SigNoz/signoz-operator/pull/68) in [SigNoz/signoz-operator](https://github.com/SigNoz/signoz-operator)
-2. ℹ️ Labeled PR [#68](https://github.com/SigNoz/signoz-operator/pull/68) in [SigNoz/signoz-operator](https://github.com/SigNoz/signoz-operator)
-3. 💪 Opened PR [#68](https://github.com/SigNoz/signoz-operator/pull/68) in [SigNoz/signoz-operator](https://github.com/SigNoz/signoz-operator)
-4. 🎉 Merged PR [#437](https://github.com/SigNoz/dashboards/pull/437) in [SigNoz/dashboards](https://github.com/SigNoz/dashboards)
-5. ℹ️ Assigned PR [#437](https://github.com/SigNoz/dashboards/pull/437) in [SigNoz/dashboards](https://github.com/SigNoz/dashboards)
+1. 🎉 Merged PR [#68](https://github.com/SigNoz/signoz-operator/pull/68) in [SigNoz/signoz-operator](https://github.com/SigNoz/signoz-operator)
+2. ℹ️ Assigned PR [#68](https://github.com/SigNoz/signoz-operator/pull/68) in [SigNoz/signoz-operator](https://github.com/SigNoz/signoz-operator)
+3. ℹ️ Labeled PR [#68](https://github.com/SigNoz/signoz-operator/pull/68) in [SigNoz/signoz-operator](https://github.com/SigNoz/signoz-operator)
+4. 💪 Opened PR [#68](https://github.com/SigNoz/signoz-operator/pull/68) in [SigNoz/signoz-operator](https://github.com/SigNoz/signoz-operator)
+5. 🎉 Merged PR [#437](https://github.com/SigNoz/dashboards/pull/437) in [SigNoz/dashboards](https://github.com/SigNoz/dashboards)
 <!--END_SECTION:activity-->
 </details>
 
