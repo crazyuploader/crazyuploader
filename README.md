@@ -76,11 +76,11 @@ Currently, things that I am most interested in right now: ***Go, Kubernetes, Sig
     <summary><b>Recent Activity</b></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#44](https://github.com/crazyuploader/tracerate/pull/44) in [crazyuploader/tracerate](https://github.com/crazyuploader/tracerate)
-2. 💪 Opened PR [#44](https://github.com/crazyuploader/tracerate/pull/44) in [crazyuploader/tracerate](https://github.com/crazyuploader/tracerate)
-3. 🎉 Merged PR [#68](https://github.com/SigNoz/signoz-operator/pull/68) in [SigNoz/signoz-operator](https://github.com/SigNoz/signoz-operator)
-4. ℹ️ Assigned PR [#68](https://github.com/SigNoz/signoz-operator/pull/68) in [SigNoz/signoz-operator](https://github.com/SigNoz/signoz-operator)
-5. ℹ️ Labeled PR [#68](https://github.com/SigNoz/signoz-operator/pull/68) in [SigNoz/signoz-operator](https://github.com/SigNoz/signoz-operator)
+1. 🎉 Merged PR [#47](https://github.com/crazyuploader/tracerate/pull/47) in [crazyuploader/tracerate](https://github.com/crazyuploader/tracerate)
+2. 🎉 Merged PR [#13](https://github.com/crazyuploader/homebrew-tools/pull/13) in [crazyuploader/homebrew-tools](https://github.com/crazyuploader/homebrew-tools)
+3. 💪 Opened PR [#47](https://github.com/crazyuploader/tracerate/pull/47) in [crazyuploader/tracerate](https://github.com/crazyuploader/tracerate)
+4. 💪 Opened PR [#13](https://github.com/crazyuploader/homebrew-tools/pull/13) in [crazyuploader/homebrew-tools](https://github.com/crazyuploader/homebrew-tools)
+5. 🎉 Merged PR [#46](https://github.com/crazyuploader/tracerate/pull/46) in [crazyuploader/tracerate](https://github.com/crazyuploader/tracerate)
 <!--END_SECTION:activity-->
 </details>
 
