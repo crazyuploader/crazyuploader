@@ -76,11 +76,11 @@ Currently, things that I am most interested in right now: ***Go, Kubernetes, Sig
     <summary><b>Recent Activity</b></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#47](https://github.com/crazyuploader/tracerate/pull/47) in [crazyuploader/tracerate](https://github.com/crazyuploader/tracerate)
-2. 🎉 Merged PR [#13](https://github.com/crazyuploader/homebrew-tools/pull/13) in [crazyuploader/homebrew-tools](https://github.com/crazyuploader/homebrew-tools)
-3. 💪 Opened PR [#47](https://github.com/crazyuploader/tracerate/pull/47) in [crazyuploader/tracerate](https://github.com/crazyuploader/tracerate)
-4. 💪 Opened PR [#13](https://github.com/crazyuploader/homebrew-tools/pull/13) in [crazyuploader/homebrew-tools](https://github.com/crazyuploader/homebrew-tools)
-5. 🎉 Merged PR [#46](https://github.com/crazyuploader/tracerate/pull/46) in [crazyuploader/tracerate](https://github.com/crazyuploader/tracerate)
+1. 🎉 Merged PR [#48](https://github.com/crazyuploader/tracerate/pull/48) in [crazyuploader/tracerate](https://github.com/crazyuploader/tracerate)
+2. 💪 Opened PR [#48](https://github.com/crazyuploader/tracerate/pull/48) in [crazyuploader/tracerate](https://github.com/crazyuploader/tracerate)
+3. 🎉 Merged PR [#47](https://github.com/crazyuploader/tracerate/pull/47) in [crazyuploader/tracerate](https://github.com/crazyuploader/tracerate)
+4. 🎉 Merged PR [#13](https://github.com/crazyuploader/homebrew-tools/pull/13) in [crazyuploader/homebrew-tools](https://github.com/crazyuploader/homebrew-tools)
+5. 💪 Opened PR [#47](https://github.com/crazyuploader/tracerate/pull/47) in [crazyuploader/tracerate](https://github.com/crazyuploader/tracerate)
 <!--END_SECTION:activity-->
 </details>
 
